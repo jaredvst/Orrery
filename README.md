@@ -1,7 +1,5 @@
 # Orrery
 
-> A standalone, AI-native Digital Audio Workstation (DAW) built with C++20 and JUCE 9.
-
 ## Capabilities
 
 ### Audio Engine & Multicore Graph
